@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "truesheet-macos-liquid-glass-repro",
+    "slug": "truesheet-macos-liquid-glass-repro",
+    "version": "1.0.0",
+    "platforms": ["ios"],
+    "ios": {
+      "bundleIdentifier": "com.repro.truesheet.liquidglass"
+    },
+    "newArchEnabled": true
+  }
+}

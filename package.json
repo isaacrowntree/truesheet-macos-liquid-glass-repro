@@ -1,0 +1,19 @@
+{
+  "name": "truesheet-macos-liquid-glass-repro",
+  "version": "1.0.0",
+  "main": "expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "ios": "expo run:ios"
+  },
+  "dependencies": {
+    "@lodev09/react-native-true-sheet": "^3.9.9",
+    "expo": "~53.0.0",
+    "react": "19.1.0",
+    "react-native": "0.79.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "typescript": "~5.8.3"
+  }
+}
